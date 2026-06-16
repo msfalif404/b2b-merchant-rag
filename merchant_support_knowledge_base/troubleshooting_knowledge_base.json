@@ -1,0 +1,102 @@
+[
+  {
+    "id": "TRB-001",
+    "category": "Troubleshooting",
+    "subcategory": "Dashboard",
+    "title": "Dashboard tampil kosong atau blank",
+    "content": "Jika dashboard tampil kosong, coba refresh halaman dengan menekan Ctrl+F5 atau Command+Shift+R untuk menghapus cache. Pastikan koneksi internet stabil. Buka dashboard di jendela incognito atau private browser. Jika masih blank, cek apakah ada pembaruan browser yang tertunda. Terakhir, coba gunakan browser lain seperti Chrome, Firefox, atau Edge. Jika semua gagal, hubungi support dengan menyertakan screenshot dan console log dari browser.",
+    "keywords": ["dashboard blank", "dashboard kosong", "white screen", "tidak ada data", "tampilan error", "dashboard kosong kok", "layar putih doang", "ga ada data muncul"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-002",
+    "category": "Troubleshooting",
+    "subcategory": "Login",
+    "title": "Tidak bisa login ke dashboard",
+    "content": "Cek kembali email dan password yang dimasukkan, pastikan tidak ada spasi di awal atau akhir. Klik Lupa Password jika ragu dengan kata sandi. Pastikan akun tidak terkunci karena 5 kali gagal login. Coba login dari perangkat atau jaringan yang berbeda. Jika masih tidak bisa, cek apakah subscription masih aktif atau akun sedang dalam masa tenggang. Hubungi support jika masalah berlanjut.",
+    "keywords": ["tidak bisa login", "gagal login", "login error", "tidak masuk dashboard", "ga bisa login", "gabisa masuk dashboard", "login error terus"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-003",
+    "category": "Troubleshooting",
+    "subcategory": "OTP",
+    "title": "Kode OTP tidak masuk ke HP",
+    "content": "Pastikan nomor telepon yang terdaftar benar dan aktif. Cek sinyal atau coba restart HP. Periksa apakah ada blokiran SMS dari pengirim tertentu. Tunggu 2 sampai 3 menit, lalu klik Kirim Ulang OTP. Jangan melakukan permintaan OTP berulang dalam waktu singkat karena bisa memicu blokiran sementara. Jika sudah 3 kali percobaan tetap gagal, gunakan metode verifikasi alternatif seperti email atau hubungi support.",
+    "keywords": ["otp tidak masuk", "kode verifikasi tidak terima", "sms otp gagal", "tidak dapat otp", "otp ga masuk", "kode verifikasi ga dapet", "sms otp ga ada"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-004",
+    "category": "Troubleshooting",
+    "subcategory": "Email",
+    "title": "Email verifikasi tidak diterima",
+    "content": "Cek folder Spam atau Junk di email Anda. Pastikan alamat email yang didaftarkan benar dan tidak ada typo. Tambahkan domain @platform.com ke daftar kontak atau safe sender. Tunggu hingga 10 menit karena email kadang tertunda. Jika belum juga masuk, klik Kirim Ulang Email Verifikasi di halaman login. Coba gunakan alamat email lain seperti Gmail atau Outlook yang lebih stabil. Jika semua gagal, hubungi support untuk verifikasi manual.",
+    "keywords": ["email verifikasi tidak masuk", "tidak terima email", "email aktivasi hilang", "verifikasi email gagal", "email verifikasi ga masuk", "ga dapet email", "email aktivasi ga ada"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-005",
+    "category": "Troubleshooting",
+    "subcategory": "Dashboard",
+    "title": "Dashboard loading terus tidak selesai",
+    "content": "Jika dashboard tidak berhenti loading, coba hapus cache browser atau gunakan mode incognito. Periksa kecepatan internet, minimal diperlukan 2 Mbps untuk dashboard berfungsi normal. Matikan ekstensi browser seperti adblocker atau VPN yang mungkin memblokir script dashboard. Coba akses dashboard di jam yang berbeda, mungkin sedang maintenance. Cek status platform di halaman status.statusplatform.com.",
+    "keywords": ["loading terus", "dashboard tidak load", "endless loading", "spinner terus", "loading mulu", "ga selesai loading", "dashboard muter terus"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-006",
+    "category": "Troubleshooting",
+    "subcategory": "Aplikasi Mobile",
+    "title": "Aplikasi mobile force close atau crash",
+    "content": "Pastikan aplikasi sudah versi terbaru, cek di Play Store atau App Store. Hapus cache aplikasi di pengaturan HP. Restart HP Anda. Jika masih crash, coba uninstall lalu install ulang aplikasi. Pastikan HP memiliki ruang penyimpanan minimal 1 GB. Untuk pengguna Android, pastikan OS minimal Android 10. Untuk iOS, minimal iOS 13. Hubungi support dengan menyertakan model HP dan versi OS.",
+    "keywords": ["aplikasi crash", "force close", "app error", "aplikasi tidak bisa dibuka", "app crash terus", "aplikasi keluar sendiri", "app gabisa dibuka"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-007",
+    "category": "Troubleshooting",
+    "subcategory": "Koneksi",
+    "title": "Error 500 atau server error",
+    "content": "Error 500 adalah masalah dari sisi server kami. Biasanya terjadi saat ada lonjakan trafik atau maintenance. Tunggu 5 sampai 15 menit, lalu refresh halaman. Cek halaman status platform untuk informasi pemeliharaan. Jika error masih muncul setelah 30 menit, laporkan ke support dengan menyertakan timestamp dan screenshot. Jangan lakukan transaksi berulang saat error ini muncul untuk menghindari double charge.",
+    "keywords": ["error 500", "server error", "internal server error", "error server", "error 500 mulu", "server error terus", "error server gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-008",
+    "category": "Troubleshooting",
+    "subcategory": "Koneksi",
+    "title": "Error 404 halaman tidak ditemukan",
+    "content": "Error 404 berarti halaman yang Anda akses tidak tersedia. Coba periksa kembali URL yang dimasukkan. Mungkin Anda menggunakan bookmark lama yang sudah tidak valid. Hapus bookmark dan akses dashboard dari halaman utama yaitu dashboard.platform.com. Jika Anda mengklik link dari email, pastikan link tidak terpotong atau rusak. Hubungi support untuk mendapatkan URL yang benar.",
+    "keywords": ["error 404", "halaman tidak ditemukan", "not found", "404 not found", "halaman ga ketemu", "error 404 terus", "link ga bisa dibuka"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-009",
+    "category": "Troubleshooting",
+    "subcategory": "Data",
+    "title": "Data tidak sinkron antara dashboard dan aplikasi",
+    "content": "Data membutuhkan waktu sinkronisasi hingga 5 menit antara dashboard dan aplikasi customer. Coba tarik ke bawah atau pull to refresh di aplikasi. Di dashboard, klik tombol Refresh Data. Pastikan tidak ada filter tanggal atau status yang membatasi tampilan. Jika sudah 1 jam masih tidak sinkron, cek apakah ada error di log sistem dengan masuk ke menu System Status. Hubungi support jika masalah berlanjut.",
+    "keywords": ["data tidak sinkron", "tidak match", "beda data", "sync error", "data ga sinkron", "data beda", "ga match datanya"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "TRB-010",
+    "category": "Troubleshooting",
+    "subcategory": "Umum",
+    "title": "Cara melaporkan bug ke tim support",
+    "content": "Untuk melaporkan bug, kirim email ke support@platform.com dengan subjek Bug Report: [fitur yang bermasalah]. Sertakan langkah-langkah yang dilakukan sebelum bug muncul, screenshot atau video rekaman layar, timestamp kejadian, perangkat dan browser yang digunakan, serta ID akun merchant Anda. Semakin detail laporan Anda, semakin cepat tim teknis kami memperbaikinya. Biasanya bug akan direspon dalam 1x24 jam.",
+    "keywords": ["lapor bug", "report bug", "laporkan error", "technical issue", "laporkan masalah teknis", "mau lapor bug", "cara report error", "laporin masalah gimana"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  }
+]

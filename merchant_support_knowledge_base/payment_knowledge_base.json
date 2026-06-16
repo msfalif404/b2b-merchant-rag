@@ -1,0 +1,102 @@
+[
+  {
+    "id": "PAY-001",
+    "category": "Payment",
+    "subcategory": "Kegagalan Pembayaran",
+    "title": "Pembayaran gagal padahal saldo cukup",
+    "content": "Jika pembayaran gagal meskipun saldo mencukupi, coba cek koneksi internet Anda. Pastikan juga kartu atau rekening tidak memiliki limit transaksi harian. Coba gunakan metode pembayaran lain atau ulangi setelah 30 menit. Jika masih gagal, hubungi bank penerbit kartu Anda atau tim support kami dengan menyertakan screenshot error.",
+    "keywords": ["pembayaran gagal", "gagal bayar", "transaksi gagal", "error payment", "gabisa bayar", "bayar gagal terus", "payment error mulu"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-002",
+    "category": "Payment",
+    "subcategory": "Kartu Kredit",
+    "title": "Kartu kredit ditolak sistem",
+    "content": "Kartu kredit bisa ditolak karena beberapa alasan: saldo tidak mencukupi, kartu sudah kadaluarsa, atau bank penerbit melakukan blokir keamanan. Hubungi bank penerbit kartu Anda untuk memastikan tidak ada blokir transaksi online. Setelah itu, coba daftarkan ulang kartu di menu Metode Pembayaran.",
+    "keywords": ["kartu ditolak", "kartu kredit ditolak", "card declined", "credit card failed", "cc ditolak", "kartu gabisa dipake", "kartu kredit ga bisa"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-003",
+    "category": "Payment",
+    "subcategory": "Double Charge",
+    "title": "Terjadi double charge atau tagihan dua kali",
+    "content": "Double charge jarang terjadi tetapi bisa disebabkan oleh gangguan koneksi saat proses pembayaran. Segera hubungi tim support kami di support@platform.com dengan menyertakan bukti transaksi double charge (screenshot atau mutasi bank). Kami akan melakukan investigasi dan refund otomatis dalam 7 sampai 14 hari kerja jika terbukti double charge.",
+    "keywords": ["double charge", "tagihan dua kali", "kebayar dua kali", "terpotong dua kali", "kena charge 2x", "kedebit dua kali", "potong saldo 2 kali"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-004",
+    "category": "Payment",
+    "subcategory": "Settlement",
+    "title": "Settlement belum masuk ke rekening",
+    "content": "Settlement atau pencairan dana biasanya membutuhkan waktu 1 sampai 3 hari kerja untuk bank yang sama, dan 3 sampai 5 hari kerja untuk antar bank berbeda. Jika sudah melebihi batas waktu tersebut, cek status settlement di Dashboard melalui menu Payment lalu pilih Riwayat Settlement. Jika status sudah Sukses tapi dana belum masuk, hubungi support dengan menyertakan bukti settlement.",
+    "keywords": ["settlement belum masuk", "pencairan belum masuk", "dana belum cair", "pembayaran dari customer belum masuk", "duit belum masuk", "settlement kemana", "dana ga cair-cair"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-005",
+    "category": "Payment",
+    "subcategory": "Virtual Account",
+    "title": "Pembayaran via virtual account tidak terdeteksi",
+    "content": "Setelah melakukan pembayaran via virtual account, sistem membutuhkan waktu hingga 2 jam untuk mendeteksi dan memverifikasi transfer. Pastikan Anda mentransfer ke nomor VA yang benar dan nominal sesuai tagihan. Jika lebih dari 2 jam status masih Belum Bayar, kirimkan bukti transfer ke support@platform.com bersama nomor VA yang digunakan.",
+    "keywords": ["virtual account", "va tidak terdeteksi", "bayar va gagal", "va tidak update", "bayar va ga kedetect", "udah transfer va tapi belum masuk", "va bermasalah"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-006",
+    "category": "Payment",
+    "subcategory": "QRIS",
+    "title": "Pembayaran QRIS gagal atau expired",
+    "content": "Kode QRIS memiliki masa berlaku 15 menit. Jika expired, Anda bisa refresh halaman pembayaran untuk mendapatkan kode QR baru. Pastikan aplikasi bank atau e-wallet Anda mendukung QRIS. Jika tetap gagal, coba gunakan metode pembayaran lain seperti transfer bank atau kartu kredit.",
+    "keywords": ["qris gagal", "qris expired", "bayar qris error", "scan qris tidak berhasil", "qris ga bisa", "scan qr gagal", "qris error terus"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-007",
+    "category": "Payment",
+    "subcategory": "Refund Customer",
+    "title": "Cara melakukan refund ke customer",
+    "content": "Masuk ke Dashboard, buka menu Payment, lalu pilih Daftar Transaksi. Cari transaksi yang akan direfund, klik Detail, lalu pilih Proses Refund. Masukkan nominal refund dan alasan. Refund akan diproses dalam 3 sampai 7 hari kerja dan dana akan kembali ke metode pembayaran awal customer. Biaya refund ditanggung oleh merchant kecuali ada kesalahan dari sistem.",
+    "keywords": ["refund customer", "pengembalian dana ke customer", "refund transaksi", "uang kembali customer", "refund customer gimana", "balikin duit customer", "cara kembaliin uang"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-008",
+    "category": "Payment",
+    "subcategory": "Metode Pembayaran",
+    "title": "Metode pembayaran apa saja yang tersedia",
+    "content": "Kami mendukung berbagai metode pembayaran: transfer bank (BCA, Mandiri, BRI, BNI, CIMB), virtual account, QRIS, kartu kredit (Visa, Mastercard, JCB), dan e-wallet (OVO, Dana, LinkAja, GoPay). Beberapa metode hanya tersedia untuk transaksi di atas nominal tertentu. Cek halaman Payment di Dashboard untuk daftar lengkap sesuai region merchant Anda.",
+    "keywords": ["metode pembayaran", "cara bayar apa saja", "payment method list", "opsi pembayaran", "bisa bayar pake apa aja", "metode bayar apa", "opsi payment ada apa"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-009",
+    "category": "Payment",
+    "subcategory": "Laporan",
+    "title": "Melihat laporan semua transaksi payment",
+    "content": "Masuk ke Dashboard, buka menu Payment, lalu pilih Laporan Transaksi. Anda bisa filter berdasarkan tanggal, metode pembayaran, status, atau customer. Klik Export untuk mengunduh laporan dalam format CSV atau Excel. Laporan ini mencakup semua transaksi masuk dari customer merchant Anda.",
+    "keywords": ["laporan transaksi", "report payment", "lihat semua pembayaran", "ekspor transaksi", "liat semua transaksi", "laporan payment gmn", "cek history transaksi"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "PAY-010",
+    "category": "Payment",
+    "subcategory": "Keamanan",
+    "title": "Transaksi dicurigai fraud atau tidak sah",
+    "content": "Jika Anda menemukan transaksi mencurigakan, segera hubungi support kami di support@platform.com. Tim kami akan melakukan investigasi dan dapat membekukan sementara dana transaksi tersebut. Jangan melanjutkan transaksi yang mencurigakan. Aktifkan fitur 3D Secure di pengaturan payment untuk mengurangi risiko fraud di masa depan.",
+    "keywords": ["fraud", "transaksi mencurigakan", "tidak sah", "penipuan payment", "claim dispute", "kena fraud gimana", "ada transaksi aneh", "transaksi ga dikenal"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "BIL-001",
+    "category": "Billing",
+    "subcategory": "Pembayaran",
+    "title": "Cara bayar tagihan",
+    "content": "Masuk ke Dashboard, buka menu Billing, lalu klik Tagihan. Pilih tagihan yang ingin dibayar, klik Bayar Sekarang. Anda bisa memilih metode pembayaran seperti transfer bank, kartu kredit, atau virtual account. Ikuti instruksi yang muncul hingga pembayaran berhasil.",
+    "keywords": ["bayar tagihan", "pembayaran", "tagihan", "bayar invoice", "gimana bayarnya", "cara bayar gmn", "mau bayar tagihan"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-002",
+    "category": "Billing",
+    "subcategory": "Invoice",
+    "title": "Kapan invoice keluar",
+    "content": "Invoice akan kami kirimkan setiap tanggal 1 bulan berjalan. Anda bisa melihat dan mengunduh invoice di Dashboard melalui menu Billing, lalu pilih Riwayat Tagihan. Invoice juga akan dikirim ke email terdaftar secara otomatis.",
+    "keywords": ["invoice", "tagihan", "kapan invoice", "faktur", "invoice kapan keluar", "tagihan kapan muncul", "kapan dapet invoice"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-003",
+    "category": "Billing",
+    "subcategory": "Refund",
+    "title": "Cara mengajukan refund",
+    "content": "Pengajuan refund dapat dilakukan dengan menghubungi tim support melalui email support@platform.com. Sertakan nomor invoice dan alasan refund. Refund hanya berlaku untuk pembayaran dalam 14 hari terakhir dan belum digunakan untuk layanan apapun. Proses refund memakan waktu 7 sampai 14 hari kerja.",
+    "keywords": ["refund", "pengembalian dana", "uang kembali", "claim refund", "mau refund gimana", "cara minta uang balik", "refund gmn caranya"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-004",
+    "category": "Billing",
+    "subcategory": "Paket Berlangganan",
+    "title": "Upgrade paket",
+    "content": "Masuk ke Dashboard, buka menu Billing, lalu pilih Kelola Paket. Klik Upgrade Paket, lalu pilih paket dengan fitur yang lebih tinggi. Biaya tambahan akan dihitung secara proporsional dari sisa masa berlangganan Anda saat ini. Konfirmasi pembayaran, lalu paket baru akan aktif dalam waktu 1x24 jam.",
+    "keywords": ["upgrade paket", "naik paket", "tambah fitur", "pindah ke paket lebih besar", "mau upgrade paket", "naik paket gimana", "upgrade gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-005",
+    "category": "Billing",
+    "subcategory": "Paket Berlangganan",
+    "title": "Downgrade paket",
+    "content": "Masuk ke Dashboard, buka menu Billing, lalu pilih Kelola Paket. Klik Downgrade Paket, lalu pilih paket dengan fitur yang lebih rendah. Downgrade akan berlaku pada siklus tagihan berikutnya, tidak secara instan. Anda tetap akan dikenakan biaya paket lama hingga periode berlangganan saat ini berakhir.",
+    "keywords": ["downgrade paket", "turun paket", "kurangi fitur", "pindah ke paket lebih kecil", "mau downgrade", "turunin paket gimana", "downgrade gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-006",
+    "category": "Billing",
+    "subcategory": "Metode Pembayaran",
+    "title": "Menambahkan kartu kredit",
+    "content": "Masuk ke Dashboard, buka menu Billing, lalu pilih Metode Pembayaran. Klik Tambah Kartu Kredit, kemudian masukkan nomor kartu, tanggal kadaluarsa, dan CVV. Sistem akan melakukan verifikasi dengan melakukan charge kecil yang akan direfund secara otomatis.",
+    "keywords": ["tambah kartu kredit", "input kartu kredit", "simpan kartu kredit", "tambahin cc", "masukin kartu kredit gimana", "simpan cc gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-007",
+    "category": "Billing",
+    "subcategory": "Metode Pembayaran",
+    "title": "Menghapus metode pembayaran",
+    "content": "Masuk ke Dashboard, buka menu Billing, lalu pilih Metode Pembayaran. Klik ikon hapus di samping metode pembayaran yang ingin dihapus. Pastikan tidak ada tagihan aktif yang menggunakan metode tersebut. Anda tidak dapat menghapus metode pembayaran jika masih ada langganan aktif.",
+    "keywords": ["hapus kartu kredit", "hapus metode bayar", "remove payment method", "hapus cc gimana", "delete metode bayar", "buang kartu kredit"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-008",
+    "category": "Billing",
+    "subcategory": "Riwayat",
+    "title": "Melihat riwayat pembayaran",
+    "content": "Masuk ke Dashboard, buka menu Billing, lalu pilih Riwayat Pembayaran. Semua transaksi pembayaran akan tampil dalam daftar lengkap. Klik salah satu transaksi untuk melihat detail invoice. Anda juga bisa mengunduh invoice dalam format PDF dari halaman tersebut.",
+    "keywords": ["riwayat bayar", "history pembayaran", "lihat tagihan lama", "download invoice", "liat history bayar", "cek pembayaran lama"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-009",
+    "category": "Billing",
+    "subcategory": "Tagihan",
+    "title": "Tagihan tidak kunjung lunas padahal sudah bayar",
+    "content": "Jika tagihan masih berstatus belum lunas padahal sudah melakukan pembayaran, tunggu hingga 2x24 jam karena sistem memerlukan waktu untuk verifikasi. Setelah itu, coba refresh halaman Dashboard. Jika masih belum berubah, segera hubungi support@platform.com dengan melampirkan bukti transfer atau konfirmasi pembayaran dari bank.",
+    "keywords": ["sudah bayar tapi belum lunas", "status tagihan tidak berubah", "pembayaran tidak masuk", "udah bayar kok belum lunas", "udah transfer tapi belum masuk", "bayar ga ke detect"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "BIL-010",
+    "category": "Billing",
+    "subcategory": "Notifikasi",
+    "title": "Mengatur notifikasi tagihan",
+    "content": "Masuk ke Dashboard, buka menu Billing, lalu pilih Notifikasi. Anda bisa memilih mau menerima notifikasi tagihan melalui email atau WhatsApp. Aktifkan fitur Pengingat Otomatis agar kami mengirimkan pengingat H-7, H-3, dan H-1 sebelum jatuh tempo.",
+    "keywords": ["atur notifikasi tagihan", "pengingat bayar", "email tagihan", "reminder invoice", "atur reminder tagihan", "notif bayar gimana"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  }
+]

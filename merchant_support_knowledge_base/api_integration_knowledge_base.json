@@ -1,0 +1,102 @@
+[
+  {
+    "id": "API-001",
+    "category": "API & Integration",
+    "subcategory": "API Key",
+    "title": "Mendapatkan API key untuk integrasi",
+    "content": "Masuk ke Dashboard, buka menu Pengembangan atau API Settings. Klik Buat API Key Baru. Beri nama untuk API key misalnya POS Integration. Pilih hak akses yang dibutuhkan: baca saja atau baca dan tulis. Setelah dibuat, simpan API key segera karena hanya akan ditampilkan satu kali. Jangan pernah membagikan API key ke pihak tidak bertanggung jawab atau menyimpannya di kode frontend.",
+    "keywords": ["api key", "dapatkan api key", "generate api key", "api credentials", "api token", "gmn dapetin api key", "cara bikin api key", "mau ambil api key"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-002",
+    "category": "API & Integration",
+    "subcategory": "API Key",
+    "title": "Cara mereset atau mengganti API key",
+    "content": "Masuk ke Dashboard, buka menu Pengembangan lalu pilih API Settings. Klik ikon reset atau hapus di samping API key yang ingin diganti. Setelah dihapus, buat API key baru. API key lama akan langsung tidak berlaku. Ganti API key jika Anda curiga ada kebocoran data atau secara berkala setiap 90 hari untuk keamanan. Pastikan aplikasi yang menggunakan API key lama sudah diperbarui dengan key baru.",
+    "keywords": ["reset api key", "ganti api key", "regenerate api key", "api key baru", "api key mau diganti", "reset api key gimana"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-003",
+    "category": "API & Integration",
+    "subcategory": "API Key",
+    "title": "Membatalkan atau menghapus API key",
+    "content": "Masuk ke Dashboard, buka menu Pengembangan lalu pilih API Settings. Klik tombol Hapus atau Revoke di samping API key yang tidak digunakan lagi. API key akan langsung tidak dapat mengakses endpoint manapun. Anda tidak bisa mengaktifkan kembali API key yang sudah dihapus, harus membuat baru. Hapus API key yang tidak terpakai untuk menjaga keamanan akun merchant.",
+    "keywords": ["hapus api key", "revoke api key", "batalkan api key", "disable api key", "matiin api key", "cabut api key"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-004",
+    "category": "API & Integration",
+    "subcategory": "Webhook",
+    "title": "Mengatur webhook untuk notifikasi event",
+    "content": "Masuk ke Dashboard, buka menu Pengembangan lalu pilih Webhook. Klik Tambah Webhook, masukkan URL endpoint Anda. Pilih event yang ingin didengarkan seperti payment.success, loyalty.point_earned, atau subscription.renewed. Sistem akan mengirimkan POST request ke URL Anda setiap event terjadi. Gunakan tools seperti webhook.site untuk testing sebelum menggunakan URL production.",
+    "keywords": ["webhook", "setup webhook", "notifikasi event", "callback url", "endpoint webhook", "pasang webhook gimana", "setup webhook gmn", "cara atur webhook"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-005",
+    "category": "API & Integration",
+    "subcategory": "Webhook",
+    "title": "Webhook gagal atau tidak terkirim",
+    "content": "Jika webhook gagal terkirim, sistem akan melakukan retry sebanyak 5 kali dengan interval 10 detik, 1 menit, 5 menit, 15 menit, dan 1 jam. Pastikan URL endpoint Anda dapat diakses dari publik dan tidak membutuhkan autentikasi tambahan. Cek log webhook di Dashboard pada menu Webhook History untuk melihat detail error. Jika semua retry gagal, event akan masuk ke failed queue dan Anda perlu memprosesnya manual via API polling.",
+    "keywords": ["webhook gagal", "webhook tidak terkirim", "callback error", "webhook failed", "webhook ga jalan", "callback ga masuk", "webhook error"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-006",
+    "category": "API & Integration",
+    "subcategory": "Webhook",
+    "title": "Melihat history dan log webhook",
+    "content": "Masuk ke Dashboard, buka menu Pengembangan lalu pilih Webhook History. Di sini Anda bisa melihat semua event yang dikirim ke webhook, status sukses atau gagal, payload request, dan response dari server Anda. Filter berdasarkan tanggal, event type, atau status. Log disimpan selama 30 hari. Gunakan informasi ini untuk debugging integrasi Anda.",
+    "keywords": ["history webhook", "log webhook", "webhook logs", "riwayat callback", "liat log webhook", "cek history webhook"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-007",
+    "category": "API & Integration",
+    "subcategory": "Rate Limit",
+    "title": "Apa itu rate limit dan batasannya",
+    "content": "Rate limit adalah batasan jumlah request API dalam periode waktu tertentu. Untuk endpoint standar, batasnya adalah 100 request per menit per API key. Untuk endpoint berat seperti export data, batasnya 10 request per menit. Jika melebihi batas, API akan meresponse status 429 Too Many Requests. Tunggu hingga periode berikutnya sebelum mengirim request baru. Merchant dengan paket Enterprise memiliki batas lebih tinggi yaitu 500 request per menit.",
+    "keywords": ["rate limit", "batasan request", "429 error", "too many requests", "api limit", "kena rate limit", "limit api berapa", "api kena throttle"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-008",
+    "category": "API & Integration",
+    "subcategory": "Rate Limit",
+    "title": "Cara menangani error rate limit",
+    "content": "Ketika menerima response 429 Too Many Requests, implementasikan exponential backoff di kode Anda. Mulai dengan menunggu 1 detik, lalu 2 detik, 4 detik, dan seterusnya. Perhatikan header response yang dikirim: X-RateLimit-Limit, X-RateLimit-Remaining, dan X-RateLimit-Reset. Header ini memberi tahu berapa request tersisa dan kapan limit akan direset. Jangan melakukan retry secara agresif karena akan memperparah kondisi.",
+    "keywords": ["handle rate limit", "429 error handling", "exponential backoff", "rate limit response", "kena 429 gimana", "api ke block", "error 429 terus"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-009",
+    "category": "API & Integration",
+    "subcategory": "OAuth",
+    "title": "Menggunakan OAuth untuk autentikasi API",
+    "content": "Untuk integrasi yang memerlukan akses atas nama merchant lain, kami mendukung OAuth 2.0. Merchant akan diarahkan ke halaman login kami, menyetujui akses yang diminta, lalu kami mengembalikan authorization code. Tukarkan code tersebut dengan access token dan refresh token. Access token berlaku 1 jam. Gunakan refresh token untuk mendapatkan access token baru tanpa meminta ulang persetujuan merchant. Dokumentasi lengkap tersedia di developer.platform.com/oauth.",
+    "keywords": ["oauth", "oauth2", "authorization code", "access token", "refresh token", "pakai oauth gimana", "cara integrasi oauth"],
+    "audience": "developer",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "API-010",
+    "category": "API & Integration",
+    "subcategory": "OAuth",
+    "title": "Scope dan permission dalam OAuth",
+    "keywords": ["scope oauth", "permission api", "hak akses oauth", "oauth scope list", "scope oauth apa aja", "hak akses api gmn"],
+    "audience": "developer",
+    "last_updated": "2026-06-15",
+    "content": "Saat meminta otorisasi OAuth, Anda harus menentukan scope yang dibutuhkan. Scope yang tersedia: read:profile untuk membaca profil merchant, write:transaction untuk membuat transaksi, read:transaction untuk melihat transaksi, write:loyalty untuk mengelola poin, dan webhook:manage untuk mengatur webhook. Merchant akan melihat scope apa saja yang Anda minta. Jangan minta scope yang tidak diperlukan. Praktek terbaik adalah meminta scope seminimal mungkin."
+  }
+]

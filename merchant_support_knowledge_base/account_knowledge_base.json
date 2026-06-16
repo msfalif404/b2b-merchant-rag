@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ACC-001",
+    "category": "Account",
+    "subcategory": "Password",
+    "title": "Lupa password",
+    "content": "Klik 'Lupa password' di halaman login, kemudian masukkan email merchant. Sistem akan mengirim tautan reset password ke email terdaftar. Tautan berlaku selama 30 menit.",
+    "keywords": ["lupa password", "reset password", "lupa kata sandi", "lupa pw", "ga inget password", "password ilang", "kelupaan password"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-002",
+    "category": "Account",
+    "subcategory": "Password",
+    "title": "Cara mengganti password",
+    "content": "Masuk ke Dashboard, buka Settings, lalu pilih Security, kemudian klik Ubah Password. Isi password lama dan password baru. Password baru minimal 8 karakter dengan kombinasi huruf dan angka. Simpan perubahan.",
+    "keywords": ["ganti password", "update password", "ubah password", "ganti pw", "mau ganti pw gimana", "gmn caranya ganti password"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-003",
+    "category": "Account",
+    "subcategory": "Email",
+    "title": "Cara mengganti email utama",
+    "content": "Masuk ke Dashboard, buka Settings, pilih Account, kemudian klik Edit Email. Verifikasi email lama melalui kode OTP. Masukkan email baru, lalu konfirmasi melalui tautan verifikasi yang dikirim ke email baru.",
+    "keywords": ["ganti email", "ubah email", "update alamat email", "mau ganti email gimana", "email salah mau ubah", "ganti email gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-004",
+    "category": "Account",
+    "subcategory": "Keamanan Akun",
+    "title": "Akun terkunci",
+    "content": "Akun terkunci sementara setelah 5 kali gagal login. Tunggu 15 menit, lalu coba lagi. Jika masih terkunci, hubungi support@platform.com untuk reset cepat melalui verifikasi identitas.",
+    "keywords": ["akun terkunci", "akun terblokir", "tidak bisa login", "gagal login", "ga bisa login", "gabisa masuk", "akun ke lock", "akun kekunci", "akun keblokir"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-005",
+    "category": "Account",
+    "subcategory": "Keamanan Akun",
+    "title": "Mengaktifkan MFA",
+    "content": "Masuk ke Dashboard, buka Settings, pilih Security, kemudian klik Multi-Factor Authentication. Pilih metode (SMS, Google Authenticator, atau Authenticator App). Scan QR code atau masukkan nomor HP, lalu konfirmasi dengan kode OTP.",
+    "keywords": ["MFA", "2FA", "autentikasi dua faktor", "keamanan akun", "aktifin MFA", "cara pasang 2FA", "verifikasi 2 langkah"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-006",
+    "category": "Account",
+    "subcategory": "Keamanan Akun",
+    "title": "Menonaktifkan MFA",
+    "content": "Masuk ke Dashboard, buka Settings, pilih Security, kemudian klik MFA, lalu pilih Nonaktifkan. Verifikasi password akun Anda. Setelah dinonaktifkan, akun hanya dilindungi oleh password.",
+    "keywords": ["nonaktifkan MFA", "hapus 2FA", "matikan autentikasi dua faktor", "matiin MFA", "off in 2FA", "cara hapus MFA gimana"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-007",
+    "category": "Account",
+    "subcategory": "Penghapusan Akun",
+    "title": "Menghapus akun secara permanen",
+    "content": "Masuk ke Dashboard, buka Settings, pilih Account, kemudian klik Hapus Akun. Baca peringatan terlebih dahulu. Semua data loyalitas, transaksi, dan konfigurasi marketing akan dihapus permanen dalam masa tenggang 14 hari. Konfirmasi dengan password, lalu klik Hapus Permanen.",
+    "keywords": ["hapus akun", "delete akun", "tutup akun", "berhenti menggunakan", "mau hapus akun gimana", "pengen tutup akun", "cabut akun"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-008",
+    "category": "Account",
+    "subcategory": "Penghapusan Akun",
+    "title": "Membatalkan penghapusan akun",
+    "content": "Jika masih dalam masa tenggang 14 hari setelah permintaan hapus akun, login kembali ke akun Anda, kemudian klik Batalkan Penghapusan. Akun akan pulih sepenuhnya beserta semua data.",
+    "keywords": ["batalkan hapus akun", "restore akun", "kembalikan akun", "ga jadi delete akun", "batal hapus", "mau balikin akun"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-009",
+    "category": "Account",
+    "subcategory": "Login",
+    "title": "Cara login pertama kali setelah registrasi",
+    "content": "Gunakan email dan password sementara yang dikirim melalui email. Sistem akan mewajibkan reset password pada login pertama. Setelah reset, login dengan password baru.",
+    "keywords": ["login pertama", "akses awal", "registrasi berhasil", "baru daftar gimana login", "abis register gmn", "pertama kali masuk"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "ACC-010",
+    "category": "Account",
+    "subcategory": "Manajemen Akun",
+    "title": "Mengubah nomor telepon untuk notifikasi",
+    "content": "Masuk ke Dashboard, buka Settings, pilih Account, kemudian klik Edit Nomor Telepon. Verifikasi dengan OTP ke nomor lama dan baru. Nomor ini digunakan untuk notifikasi transaksi dan kode keamanan.",
+    "keywords": ["ubah nomor telepon", "ganti no hp", "update kontak", "ganti nomor wa", "ubah no telp", "mau ganti hp gimn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  }
+]

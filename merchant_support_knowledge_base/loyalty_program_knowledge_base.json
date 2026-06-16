@@ -1,0 +1,102 @@
+[
+  {
+    "id": "LOY-001",
+    "category": "Loyalty Program",
+    "subcategory": "Poin",
+    "title": "Poin tidak bertambah setelah transaksi",
+    "content": "Jika poin tidak bertambah setelah customer melakukan transaksi, cek terlebih dahulu apakah transaksi sudah berstatus Sukses atau Settlement. Poin baru akan masuk maksimal 2 jam setelah transaksi sukses. Pastikan juga program loyalitas sedang aktif dan customer terdaftar sebagai member. Jika sudah lebih dari 2 jam, hubungi support dengan menyertakan ID transaksi.",
+    "keywords": ["poin tidak bertambah", "poin tidak masuk", "loyalty point hilang", "poin tidak update", "poin ga nambah", "poin kok ga masuk", "point ga update"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-002",
+    "category": "Loyalty Program",
+    "subcategory": "Poin",
+    "title": "Aturan perolehan poin untuk customer",
+    "content": "Customer mendapatkan 1 poin untuk setiap Rp10.000 transaksi yang berhasil. Untuk transaksi pembayaran via QRIS, poin hanya berlaku untuk transaksi di atas Rp25.000. Poin tidak diberikan untuk transaksi refund atau pembatalan. Merchant dapat mengatur multiplier poin di Dashboard pada menu Loyalty Program lalu pilih Pengaturan.",
+    "keywords": ["aturan poin", "perolehan poin", "cara dapat poin", "poin reward system", "cara dapet poin gimana", "poin dapat dari mana", "aturan poin gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-003",
+    "category": "Loyalty Program",
+    "subcategory": "Poin",
+    "title": "Cek total poin customer",
+    "content": "Masuk ke Dashboard, buka menu Loyalty Program, lalu pilih Manajemen Member. Cari nama atau ID customer, klik Detail. Di halaman tersebut akan terlihat total poin yang dimiliki, riwayat perolehan, dan riwayat penukaran poin. Anda juga bisa mengunduh laporan poin semua customer dalam format CSV.",
+    "keywords": ["cek poin customer", "total poin", "lihat poin member", "saldo poin", "cek poin berapa", "liat total poin", "saldo poin gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-004",
+    "category": "Loyalty Program",
+    "subcategory": "Reward",
+    "title": "Reward tidak bisa ditukar",
+    "content": "Jika customer gagal menukar reward, pastikan poin customer mencukupi dan reward masih tersedia stoknya. Beberapa reward memiliki batasan minimal transaksi dalam 30 hari terakhir. Cek juga apakah reward belum melewati masa berlaku. Jika semua syarat terpenuhi tapi tetap gagal, minta customer untuk logout lalu login kembali ke akun mereka.",
+    "keywords": ["reward tidak bisa ditukar", "gagal tukar poin", "reward error", "penukaran reward gagal", "ga bisa tuker reward", "reward gabisa dituker", "tuker hadiah gagal"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-005",
+    "category": "Loyalty Program",
+    "subcategory": "Reward",
+    "title": "Cara menambahkan reward baru",
+    "content": "Masuk ke Dashboard, buka menu Loyalty Program, lalu pilih Daftar Reward. Klik Tambah Reward, lalu isi nama reward, jumlah poin yang dibutuhkan, deskripsi, dan stok reward. Anda juga bisa mengunggah foto reward. Setelah disimpan, reward akan langsung muncul di aplikasi customer. Reward dengan stok habis akan otomatis tersembunyi.",
+    "keywords": ["tambah reward", "buat reward baru", "add reward", "voucher reward", "tambahin reward baru", "bikin reward gimana", "cara buat reward"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-006",
+    "category": "Loyalty Program",
+    "subcategory": "Reward",
+    "title": "Mengatur poin untuk satu reward",
+    "content": "Masuk ke Dashboard, buka menu Loyalty Program, lalu pilih Daftar Reward. Klik Edit di samping reward yang ingin diubah. Ganti jumlah poin yang dibutuhkan, lalu simpan perubahan. Perubahan hanya berlaku untuk penukuran reward setelah perubahan disimpan, tidak berlaku untuk penukaran yang sudah dalam proses.",
+    "keywords": ["atur poin reward", "ubah poin reward", "set reward point", "ganti poin reward", "ubah point reward gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-007",
+    "category": "Loyalty Program",
+    "subcategory": "Kadaluarsa Poin",
+    "title": "Poin customer kadaluarsa",
+    "content": "Poin loyalty memiliki masa berlaku 12 bulan dari tanggal perolehan. Poin akan otomatis hangus jika tidak digunakan dalam 12 bulan. Customer akan menerima notifikasi email dan WhatsApp 30 hari, 14 hari, dan 3 hari sebelum poin kadaluarsa. Merchant tidak bisa mengembalikan poin yang sudah kadaluarsa kecuali dalam kondisi error sistem.",
+    "keywords": ["poin kadaluarsa", "expired points", "poin hangus", "poin hilang karena lama", "poin expired", "poin ilang", "point hangus"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-008",
+    "category": "Loyalty Program",
+    "subcategory": "Kadaluarsa Poin",
+    "title": "Cek poin yang akan kadaluarsa",
+    "content": "Masuk ke Dashboard, buka menu Loyalty Program, lalu pilih Laporan Poin. Klik filter Kadaluarsa dalam 30 Hari. Sistem akan menampilkan daftar customer beserta jumlah poin yang akan hangus. Anda bisa mengunduh laporan ini untuk melakukan campaign reminder ke customer sebelum poin mereka kadaluarsa.",
+    "keywords": ["cek poin mau expired", "poin segera hangus", "laporan poin kadaluarsa", "poin mau expired kapan", "cek poin yg mau hangus", "poin hampir kadaluarsa"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-009",
+    "category": "Loyalty Program",
+    "subcategory": "Tier Member",
+    "title": "Cara mengatur tier member (Silver, Gold, Platinum)",
+    "content": "Masuk ke Dashboard, buka menu Loyalty Program, lalu pilih Tier Member. Anda bisa mengatur nama tier, minimal poin untuk mencapai tier, dan benefit setiap tier. Contoh: Silver untuk 0-500 poin, Gold untuk 501-1500 poin, Platinum untuk di atas 1500 poin. Perubahan tier akan otomatis dihitung ulang setiap akhir bulan.",
+    "keywords": ["tier member", "silver gold platinum", "level member", "member level", "tingkatan member", "setting tier member gimana", "atur level member", "bikin tier gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "LOY-010",
+    "category": "Loyalty Program",
+    "subcategory": "Tier Member",
+    "title": "Benefit untuk setiap tier member",
+    "content": "Member Silver mendapatkan 1x poin per transaksi. Member Gold mendapatkan 1.5x poin plus voucher ulang tahun. Member Platinum mendapatkan 2x poin, voucher ulang tahun, akses event eksklusif, dan prioritas customer service. Anda bisa mengedit benefit tier kapan saja di menu Loyalty Program lalu pilih Benefit Tier.",
+    "keywords": ["benefit member", "keuntungan tier", "privilege member", "fasilitas loyalitas", "benefit member apa aja", "keuntungan tiap tier", "member gold dapet apa"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  }
+]

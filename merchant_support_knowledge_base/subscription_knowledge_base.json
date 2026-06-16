@@ -1,0 +1,102 @@
+[
+  {
+    "id": "SUB-001",
+    "category": "Subscription",
+    "subcategory": "Pembatalan",
+    "title": "Cara cancel subscription",
+    "content": "Masuk ke Dashboard, buka menu Subscription, lalu pilih Kelola Langganan. Klik Cancel Subscription di bagian bawah halaman. Anda akan diminta mengisi alasan pembatalan. Setelah dikonfirmasi, subscription akan tetap aktif hingga akhir periode berbayar saat ini, lalu tidak akan diperpanjang otomatis.",
+    "keywords": ["cancel subscription", "batalkan langganan", "berhenti langganan", "tidak lanjut", "cancel", "mau berhenti langganan", "cancel gimana", "ga mau lanjut subscribe"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-002",
+    "category": "Subscription",
+    "subcategory": "Perpanjangan",
+    "title": "Perpanjang langganan secara manual",
+    "content": "Masuk ke Dashboard, buka menu Subscription, lalu pilih Perpanjang Langganan. Pilih durasi perpanjangan (bulanan, 3 bulan, atau tahunan). Klik Bayar dan selesaikan pembayaran melalui metode yang tersedia. Langganan akan otomatis bertambah dari tanggal kadaluarsa saat ini.",
+    "keywords": ["perpanjang langganan", "perpanjang subscription", "perpanjang manual", "bayar langganan", "perpanjang manual gimana", "renew langganan gmn", "mau perpanjang subscribe"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-003",
+    "category": "Subscription",
+    "subcategory": "Perpanjangan",
+    "title": "Cara mengaktifkan perpanjangan otomatis",
+    "content": "Masuk ke Dashboard, buka menu Subscription, lalu pilih Pengaturan. Nyalakan toggle Autopay atau Perpanjangan Otomatis. Sistem akan secara otomatis menagih metode pembayaran yang tersimpan setiap periode berlangganan. Anda akan menerima notifikasi email 7 hari sebelum tagihan diproses.",
+    "keywords": ["auto renew", "perpanjangan otomatis", "autopay", "bayar otomatis", "aktifin autopay", "auto renew gimana", "bayar otomatis gmn caranya"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-004",
+    "category": "Subscription",
+    "subcategory": "Perpanjangan",
+    "title": "Cara menonaktifkan perpanjangan otomatis",
+    "content": "Masuk ke Dashboard, buka menu Subscription, lalu pilih Pengaturan. Matikan toggle Autopay atau Perpanjangan Otomatis. Setelah dimatikan, subscription tidak akan diperpanjang otomatis pada akhir periode. Anda tetap bisa memperpanjang secara manual kapan saja sebelum masa aktif habis.",
+    "keywords": ["nonaktifkan auto renew", "matikan perpanjangan otomatis", "stop autopay", "matiin autopay", "stop auto renew", "ga mau bayar otomatis"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-005",
+    "category": "Subscription",
+    "subcategory": "Ganti Paket",
+    "title": "Ganti paket berlangganan",
+    "content": "Masuk ke Dashboard, buka menu Subscription, lalu pilih Ganti Paket. Anda bisa memilih paket lain yang tersedia. Jika upgrade ke paket lebih tinggi, biaya tambahan akan dihitung proporsional dan langsung berlaku. Jika downgrade ke paket lebih rendah, perubahan akan berlaku pada siklus berikutnya.",
+    "keywords": ["ganti paket", "ubah paket", "pindah paket", "change plan", "switch subscription", "pindah paket gimana", "mau ganti plan", "switch paket gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-006",
+    "category": "Subscription",
+    "subcategory": "Status",
+    "title": "Cek status subscription aktif atau tidak",
+    "content": "Masuk ke Dashboard, buka menu Subscription. Di halaman utama akan terlihat status langganan Anda: Aktif, Hampir Kadaluarsa, Kedaluarsa, atau Ditangguhkan. Anda juga bisa melihat tanggal mulai dan tanggal berakhir periode saat ini.",
+    "keywords": ["cek status subscription", "status langganan", "apakah masih aktif", "masa berlaku", "langganan masih aktif ga", "cek subscribe masih jalan ga", "status langganan gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-007",
+    "category": "Subscription",
+    "subcategory": "Riwayat",
+    "title": "Melihat riwayat subscription",
+    "content": "Masuk ke Dashboard, buka menu Subscription, lalu pilih Riwayat. Semakin perubahan paket, perpanjangan, dan pembayaran subscription akan tampil dalam daftar kronologis. Klik salah satu entri untuk melihat detail lengkapnya.",
+    "keywords": ["riwayat subscription", "history langganan", "log perubahan paket", "liat history langganan", "riwayat subscribe gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-008",
+    "category": "Subscription",
+    "subcategory": "Pembatalan",
+    "title": "Membatalkan permintaan cancel subscription",
+    "content": "Jika Anda sudah mengajukan cancel subscription tetapi berubah pikiran sebelum periode berakhir, masuk ke Dashboard, buka menu Subscription, lalu klik Batalkan Permintaan Cancel. Subscription akan kembali normal dan terus berlanjut ke periode berikutnya dengan tagihan otomatis.",
+    "keywords": ["batalkan cancel", "urungkan pembatalan", "lanjut langganan lagi", "ga jadi cancel", "batal cancel gimana", "mau lanjut langganan lagi"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-009",
+    "category": "Subscription",
+    "subcategory": "Invoice",
+    "title": "Mengunduh invoice subscription",
+    "content": "Masuk ke Dashboard, buka menu Subscription, lalu pilih Invoice. Daftar invoice subscription akan muncul. Klik Download di samping invoice yang diinginkan untuk mengunduh dalam format PDF. Invoice subscription berbeda dengan invoice transaksi pembayaran biasa.",
+    "keywords": ["download invoice subscription", "unduh bukti langganan", "faktur subscription", "unduh bukti bayar subscribe", "invoice langganan gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "SUB-010",
+    "category": "Subscription",
+    "subcategory": "Tenggat Waktu",
+    "title": "Apa yang terjadi jika subscription kadaluarsa",
+    "content": "Jika subscription kadaluarsa, akun Anda akan masuk mode read-only selama 14 hari grace period. Anda masih bisa login dan mengunduh data, tetapi tidak bisa membuat transaksi baru atau mengakses fitur premium. Setelah 14 hari tanpa perpanjangan, akun akan ditangguhkan dan data loyalitas tidak bisa diakses. Hubungi support jika ingin mengaktifkan kembali setelah masa tenggang habis.",
+    "keywords": ["subscription kadaluarsa", "lewat jatuh tempo", "grace period", "akun nonaktif", "langganan expired gimana", "subscribe habis trs gmn", "akun nonaktif karena subscription"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  }
+]

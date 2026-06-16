@@ -1,0 +1,102 @@
+[
+  {
+    "id": "MKT-001",
+    "category": "Marketing",
+    "subcategory": "Campaign",
+    "title": "Cara membuat campaign marketing baru",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih Buat Campaign. Pilih jenis campaign: diskon, cashback, poin ganda, atau voucher. Tentukan nama campaign, periode berlangsung, dan target customer (semua member atau tier tertentu). Setelah disimpan, campaign akan langsung aktif sesuai jadwal yang ditentukan.",
+    "keywords": ["buat campaign", "campaign marketing", "promo baru", "buat promo", "bikin campaign gimana", "cara buat promo", "mau bikin diskon"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-002",
+    "category": "Marketing",
+    "subcategory": "Campaign",
+    "title": "Campaign tidak muncul di aplikasi customer",
+    "content": "Jika campaign sudah dibuat tapi tidak muncul, cek periode campaign apakah sudah dimulai. Pastikan status campaign Aktif bukan Draft. Periksa juga apakah target customer sesuai, misalnya campaign hanya untuk member Platinum maka member Silver tidak akan melihatnya. Tunggu hingga 15 menit setelah campaign dibuat untuk sinkronisasi sistem.",
+    "keywords": ["campaign tidak muncul", "promo tidak terlihat", "customer tidak lihat promo", "campaign ga muncul", "promo ga keliatan", "customer ga liat promo"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-003",
+    "category": "Marketing",
+    "subcategory": "Diskon",
+    "title": "Membuat promo diskon persentase",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih Buat Campaign, kemudian pilih Diskon. Pilih jenis Diskon Persentase, masukkan nilai diskon (contoh: 20 untuk diskon 20%). Tentukan minimal belanja jika ada. Diskon akan otomatis terpotong di halaman checkout customer. Diskon tidak berlaku untuk produk tertentu yang sudah diatur sebelumnya.",
+    "keywords": ["diskon persen", "promo diskon", "potongan harga", "diskon percentage", "bikin diskon persen", "cara kasih potongan harga"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-004",
+    "category": "Marketing",
+    "subcategory": "Cashback",
+    "title": "Membuat promo cashback",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih Buat Campaign, kemudian pilih Cashback. Tentukan nominal cashback (contoh: Rp10.000) atau persentase cashback (contoh: 10%). Cashback akan masuk sebagai poin loyalty atau saldo dompet digital customer dalam waktu 2 jam setelah transaksi sukses. Cashback tidak bisa digabung dengan promo diskon dalam satu transaksi.",
+    "keywords": ["cashback", "promo cashback", "uang kembali", "cashback promo", "bikin cashback gimana", "cara buat promo cashback"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-005",
+    "category": "Marketing",
+    "subcategory": "Poin Ganda",
+    "title": "Membuat promo poin ganda",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih Buat Campaign, kemudian pilih Poin Ganda. Tentukan multiplier poin (contoh: 2 untuk 2x poin, 3 untuk 3x poin). Selama periode campaign, customer akan mendapatkan poin sesuai multiplier dari total transaksi. Promo poin ganda berlaku otomatis tanpa perlu kode promo.",
+    "keywords": ["poin ganda", "double point", "multiplier poin", "2x poin", "3x poin", "bikin poin ganda", "double point gimana"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-006",
+    "category": "Marketing",
+    "subcategory": "Voucher",
+    "title": "Membuat dan membagikan voucher",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih Voucher. Klik Buat Voucher, masukkan nominal diskon atau persentase, tentukan minimal belanja, dan periode berlaku. Pilih metode distribusi: kode unik per customer atau kode publik untuk semua customer. Setelah dibuat, bagikan kode voucher melalui email blast atau WhatsApp broadcast.",
+    "keywords": ["buat voucher", "kode promo", "voucher diskon", "promo code", "bikin voucher gimana", "buat kode promo", "voucher gmn caranya"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-007",
+    "category": "Marketing",
+    "subcategory": "Blast Email",
+    "title": "Mengirim broadcast email ke customer",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih Email Blast. Klik Buat Email Baru, tulis subjek dan konten email. Pilih target penerima (semua customer, customer aktif 30 hari terakhir, atau berdasarkan tier). Jadwalkan pengiriman atau kirim sekarang. Customer akan menerima email dalam waktu 1 jam. Batas pengiriman adalah 10.000 email per hari.",
+    "keywords": ["blast email", "email marketing", "broadcast email", "kirim email ke customer", "kirim email blast gimana", "broadcast email gmn", "mau blast email"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-008",
+    "category": "Marketing",
+    "subcategory": "WhatsApp Blast",
+    "title": "Mengirim broadcast WhatsApp ke customer",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih WhatsApp Blast. Klik Buat Pesan Baru, tulis teks pesan (maksimal 1.024 karakter). Pilih target penerima. Pesan akan dikirim melalui official WhatsApp business account. Customer yang tidak menyetujui notifikasi WhatsApp tidak akan menerima pesan. Batas pengiriman 1.000 pesan per hari.",
+    "keywords": ["blast wa", "whatsapp marketing", "broadcast wa", "kirim wa ke customer", "blast wa gimana", "kirim wa massal", "broadcast whatsapp gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-009",
+    "category": "Marketing",
+    "subcategory": "Segmentasi Customer",
+    "title": "Membuat segmentasi customer untuk campaign",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih Segmentasi. Klik Buat Segmentasi baru. Anda bisa memfilter berdasarkan tier member, total transaksi dalam 30 hari, frekuensi transaksi, lokasi, atau tanggal registrasi. Segmentasi dapat digunakan untuk menargetkan campaign tertentu agar lebih efektif. Contoh: customer yang tidak transaksi dalam 60 hari untuk kampanye reaktivasi.",
+    "keywords": ["segmentasi customer", "filter customer", "target customer", "customer segmentation", "filter customer gimana", "bikin segmen customer", "targeting gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  },
+  {
+    "id": "MKT-010",
+    "category": "Marketing",
+    "subcategory": "Laporan",
+    "title": "Melihat laporan performa campaign",
+    "content": "Masuk ke Dashboard, buka menu Marketing, lalu pilih Laporan Campaign. Anda bisa melihat total transaksi selama campaign, jumlah customer yang berpartisipasi, total diskon diberikan, total cashback diberikan, dan ROI campaign. Filter berdasarkan periode atau nama campaign tertentu. Klik Export untuk mengunduh laporan dalam format CSV atau Excel.",
+    "keywords": ["laporan campaign", "performa promo", "roi campaign", "efektivitas marketing", "liat laporan campaign", "hasil promo gimana", "performa campaign gmn"],
+    "audience": "merchant",
+    "last_updated": "2026-06-15"
+  }
+]
